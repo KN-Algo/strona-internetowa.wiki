@@ -1,10 +1,10 @@
-# Zgłoszenie błędów i pomysłów 💡❗
+# Zgłoszenie błędów i pomysłów
 
 Jeśli podczas pracy z **stroną internetową KN Algo** napotkasz błąd lub masz pomysł na nową funkcjonalność, poniżej znajdziesz instrukcję, jak zgłosić te informacje.
 
 ---
 
-## Zgłoszenie błędów ❗
+## Zgłoszenie błędów
 
 ### 1. Przed zgłoszeniem
 Przed utworzeniem nowego zgłoszenia, upewnij się, że:
@@ -25,7 +25,7 @@ Aby zgłosić błąd, wykonaj następujące kroki:
 5. Kliknij **Submit new issue**.
 ---
 
-## Zgłoszenie pomysłów 💡
+## Zgłoszenie pomysłów
 
 ### Jak zgłosić pomysł?
 1. Przejdź do zakładki [Issues](https://github.com/KN-Algo/strona-internetowa/issues).
