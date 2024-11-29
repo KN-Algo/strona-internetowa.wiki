@@ -23,12 +23,6 @@ Aby zgłosić błąd, wykonaj następujące kroki:
    - Aktualny rezultat (co nie działa).
    - Załącz screeny/logi (jeśli to możliwe).
 5. Kliknij **Submit new issue**.
-
-### 3. Priorytety zgłoszeń
-- **High** – Krytyczne błędy blokujące działanie strony.
-- **Medium** – Błędy wpływające na użyteczność, ale nie blokujące działania.
-- **Low** – Drobne problemy, np. literówki, małe błędy stylistyczne.
-
 ---
 
 ## Zgłoszenie pomysłów 💡
